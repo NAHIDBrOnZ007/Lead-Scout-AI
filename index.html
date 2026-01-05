@@ -1,6 +1,6 @@
-
 <!DOCTYPE html>
 <html lang="en" class="dark">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,53 +8,79 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
     <style>
         :root {
             color-scheme: dark;
         }
+
         body {
             font-family: 'Inter', sans-serif;
             background-color: #000000;
             color: #f8fafc;
             overflow-x: hidden;
         }
-        h1, h2, h3, h4, .font-heading {
+
+        h1,
+        h2,
+        h3,
+        h4,
+        .font-heading {
             font-family: 'Space Grotesk', sans-serif;
         }
+
         .bg-grid {
             background-size: 40px 40px;
             background-image: linear-gradient(to right, #111 1px, transparent 1px),
-                              linear-gradient(to bottom, #111 1px, transparent 1px);
+                linear-gradient(to bottom, #111 1px, transparent 1px);
         }
+
         .neo-glass {
             background: rgba(10, 10, 10, 0.7);
             backdrop-filter: blur(20px) saturate(180%);
             border: 1px solid rgba(255, 255, 255, 0.08);
             box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
         }
+
         @keyframes flow {
-            0% { transform: translate(-50%, -50%) rotate(0deg); }
-            100% { transform: translate(-50%, -50%) rotate(360deg); }
+            0% {
+                transform: translate(-50%, -50%) rotate(0deg);
+            }
+
+            100% {
+                transform: translate(-50%, -50%) rotate(360deg);
+            }
         }
+
         .animate-glow {
             filter: blur(80px);
             opacity: 0.15;
             animation: flow 20s infinite linear;
         }
+
         .shimmer {
             background: linear-gradient(90deg, #0a0a0a 25%, #1a1a1a 50%, #0a0a0a 75%);
             background-size: 200% 100%;
             animation: shimmer-load 2s infinite linear;
         }
+
         @keyframes shimmer-load {
-            0% { background-position: -200% 0; }
-            100% { background-position: 200% 0; }
+            0% {
+                background-position: -200% 0;
+            }
+
+            100% {
+                background-position: 200% 0;
+            }
         }
     </style>
 </head>
+
 <body class="bg-grid">
     <div id="root"></div>
-<script type="module" src="/index.tsx"></script>
+    <script type="module" src="./index.tsx"></script>
 </body>
+
 </html>
