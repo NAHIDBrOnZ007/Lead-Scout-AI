@@ -1,0 +1,5 @@
+{
+  "name": "Lead-Scout AI",
+  "description": "An intelligent lead discovery tool that finds founders, owners, and key employees from any website URL using Google Search and Gemini AI reasoning.",
+  "requestFramePermissions": []
+}
