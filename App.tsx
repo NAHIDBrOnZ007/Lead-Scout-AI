@@ -1,8 +1,8 @@
 
 import React, { useState, useEffect, useRef } from 'react';
-import { discoverLeads } from '@/services/gemini-service';
-import { DiscoveryResult, ContactCategory } from '@/types';
-import ContactCard from '@/components/contact-card';
+import { discoverLeads } from './services/intel.ts';
+import { DiscoveryResult, ContactCategory } from './schema.ts';
+import ContactCard from './components/card.tsx';
 
 const App: React.FC = () => {
   const [url, setUrl] = useState('');
